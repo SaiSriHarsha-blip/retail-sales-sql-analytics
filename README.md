@@ -158,4 +158,4 @@ It provides hands-on experience with:
 
 **K. V. Sai Sriharsha**
 
-B.Tech – Computer Science and Engineering (AI & ML)\
+B.Tech – Computer Science and Engineering (AI & ML)
